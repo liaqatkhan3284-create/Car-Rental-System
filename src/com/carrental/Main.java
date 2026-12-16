@@ -14,7 +14,6 @@ public class Main {
 
         DatabaseManager.initializeDatabase();
 
-
         UserRepository userRepo = new UserRepository();
         VehicleRepository vehicleRepo = new VehicleRepository();
         RentalRepository rentalRepo = new RentalRepository();
