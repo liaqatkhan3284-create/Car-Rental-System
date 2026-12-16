@@ -11,16 +11,16 @@ import javax.swing.*;
 
 public class Main {
     public static void main(String[] args) {
-        // Initialize SQLite database and seed initial data
+
         DatabaseManager.initializeDatabase();
 
-        // Dependency Injection following SOLID principles
+
         UserRepository userRepo = new UserRepository();
         VehicleRepository vehicleRepo = new VehicleRepository();
         RentalRepository rentalRepo = new RentalRepository();
         RentalService rentalService = new RentalService(userRepo, vehicleRepo, rentalRepo);
 
-        // Register Observer/Event listener for maintenance threshold alerts
+
         rentalService.addMaintenanceAlertListener(alertMsg ->
                 SwingUtilities.invokeLater(() ->
                         JOptionPane.showMessageDialog(null, alertMsg, "Maintenance Alert Event", JOptionPane.WARNING_MESSAGE)
