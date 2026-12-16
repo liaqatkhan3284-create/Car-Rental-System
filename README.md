@@ -15,9 +15,9 @@ A desktop Java application implementing a three-level role-based Car Rental Mana
 - `com.carrental.ui`: `LoginDialog`, `RegisterDialog`, `AdminDashboardFrame`, `ManagerDashboardFrame`, `CustomerDashboardFrame`
 
 ## Default Accounts
-- **Admin**: Username `admin` | Password `admin`
-- **Manager**: Username `Jonas` | Password `Jonaitis`
-- **Customer**: Username `Petras` | Password `Petraitis`
+- **Admin**: Username `Liaqat` | Password `Khan`
+- **Manager**: Username `Saqib` | Password `Khan`
+- **Customer**: Username `Uzair` | Password `Ahmad`
 *(Note: Any newly registered Manager or Customer automatically gets `username = firstName` and `password = lastName` per project specification.)*
 
 ## How to Run
