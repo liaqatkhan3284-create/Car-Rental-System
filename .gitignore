@@ -1,0 +1,17 @@
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled files
+out/
+*.class
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Operating system files
+.DS_Store
+Thumbs.db
